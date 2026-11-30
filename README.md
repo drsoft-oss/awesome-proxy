@@ -184,6 +184,8 @@ Tools to test, validate, and benchmark proxy speed, anonymity, and geo-location.
 - [drsoft-oss/proxybench](https://github.com/drsoft-oss/proxybench) — Proxy checker and health monitor CLI — validate and benchmark HTTP, SOCKS5, and Shadowsocks proxies.
 - [fate0/proxypool](https://github.com/fate0/proxypool) — Automated proxy pool with collection, validation, and a REST API.
 - [monosans/proxy-list](https://github.com/monosans/proxy-list) — Continuously updated proxy lists with built-in validation.
+- [planetlinkinc/clash-singbox-converter](https://github.com/planetlinkinc/clash-singbox-converter) — Zero-dependency offline Clash/Mihomo YAML, Sing-Box JSON, and proxy URI (VLESS REALITY, AnyTLS, Hysteria2, Trojan, SS, VMess) converter and validator.
+- [planetlinkinc/freeguard-protocol-benchmark](https://github.com/planetlinkinc/freeguard-protocol-benchmark) — Zero-dependency CLI and self-hostable Cloudflare Worker for reproducible proxy/VPN latency, jitter, and throughput benchmarks.
 
 ---
 
