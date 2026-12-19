@@ -172,6 +172,7 @@ Frameworks and tools for web scraping that support proxy rotation — essential 
 - [scrapy/scrapy](https://github.com/scrapy/scrapy) — Fast, high-level Python web scraping framework with middleware for proxy rotation.
 - [AmazingAng/proxy-pool](https://github.com/AmazingAng/proxy-pool) — Python proxy pool for web scraping with automated collection and validation.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Turn entire websites into LLM-ready markdown — handles proxies, JS rendering, and dynamic content.
+- [FlashIP](https://www.flaship.com/?r=market) — Global proxy network for data collection: 90M+ real exclusive IPs across 195+ countries and regions (99.9% uptime) with static residential, static datacenter, dynamic residential and dynamic mobile behind one API.
 
 > 🕷️ **Scraping at scale?** Rotating residential and datacenter proxies prevent IP bans. [anonymous-proxies.net](https://anonymous-proxies.net?utm_source=github&utm_medium=link&utm_campaign=awesome-proxy) offers HTTP and SOCKS5 proxies in 100+ locations, optimized for scraping workloads.
 
