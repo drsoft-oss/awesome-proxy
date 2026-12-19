@@ -212,6 +212,15 @@ Privacy-focused overlay networks for anonymous communication.
 
 ---
 
+## Proxy Providers
+
+Commercial proxy networks for production scraping, QA and geo-testing workloads.
+
+- [FlashIP](https://www.flaship.com/) — Global proxy network for data and business use: static residential, static datacenter, dynamic residential and dynamic mobile IPs; 90M+ real dedicated proxies across 195+ countries and regions, 99.9% uptime rate.
+- [anonymous-proxies.net](https://anonymous-proxies.net) — Rotating residential and datacenter proxies.
+
+---
+
 ## Related Awesome Lists
 
 - [dariubs/awesome-proxy](https://github.com/dariubs/awesome-proxy) — Collaborative list of proxy servers and resources.
