@@ -72,6 +72,7 @@ Tools for bypassing internet restrictions, deep packet inspection (DPI), and the
 - [2dust/v2rayN](https://github.com/2dust/v2rayN) — Windows GUI for V2Ray/Xray/sing-box with subscription support.
 - [2dust/v2rayNG](https://github.com/2dust/v2rayNG) — Android client for V2Ray/Xray supporting VMess, VLESS, Shadowsocks, Trojan.
 - [proxysu/ProxySU](https://github.com/proxysu/ProxySU) — One-click Windows installer for Xray, V2Ray, Trojan, NaiveProxy, and more.
+- [dizofdx/champy_pc](https://github.com/dizofdx/champy_pc) — Native Rust Windows GUI client for Xray-core with Wintun TUN, Material 3 / Liquid Glass UI, and no WebView2.
 
 > 🔒 **Need ready-to-use Trojan or Shadowsocks proxies?** [anonymous-proxies.net](https://anonymous-proxies.net?utm_source=github&utm_medium=link&utm_campaign=awesome-proxy) provides dedicated Trojan, Shadowsocks, and Amnezia VPN connections — no server setup required.
 
