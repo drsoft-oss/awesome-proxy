@@ -72,6 +72,7 @@ Tools for bypassing internet restrictions, deep packet inspection (DPI), and the
 - [2dust/v2rayN](https://github.com/2dust/v2rayN) — Windows GUI for V2Ray/Xray/sing-box with subscription support.
 - [2dust/v2rayNG](https://github.com/2dust/v2rayNG) — Android client for V2Ray/Xray supporting VMess, VLESS, Shadowsocks, Trojan.
 - [proxysu/ProxySU](https://github.com/proxysu/ProxySU) — One-click Windows installer for Xray, V2Ray, Trojan, NaiveProxy, and more.
+- [VPNSmith VLESS REALITY config generator](https://www.vpnsmith.com/en/tools/vless-reality-config-generator) - Browser-side generator for an Xray VLESS + REALITY server config, the matching client config, a vless:// share link and QR code (X25519 keys created locally with WebCrypto).
 
 > 🔒 **Need ready-to-use Trojan or Shadowsocks proxies?** [anonymous-proxies.net](https://anonymous-proxies.net?utm_source=github&utm_medium=link&utm_campaign=awesome-proxy) provides dedicated Trojan, Shadowsocks, and Amnezia VPN connections — no server setup required.
 
